@@ -7,7 +7,7 @@ import asyncio
 from opentracing.mocktracer import MockTracer
 from opentracing.scope_managers.asyncio import AsyncioScopeManager
 from ..testcase import OpenTracingTestCase
-from ..utils import RefCount, get_logger, stop_loop_when
+from ..utils import get_logger, stop_loop_when
 
 
 random.seed()

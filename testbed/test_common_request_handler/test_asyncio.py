@@ -1,7 +1,5 @@
 from __future__ import print_function
 
-import functools
-
 import asyncio
 
 from opentracing.ext import tags
